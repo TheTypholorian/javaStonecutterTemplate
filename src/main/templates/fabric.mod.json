@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "${description}",
+  "authors": [
+    "${authors}"
+  ],
+  "license": "${license}",
+  "contact": {
+    "issues": "https://github.com/${template.github}/issues/",
+    "sources": "https://github.com/${template.github}/"
+  },
+  "icon": "icon.png",
+  "entrypoints": {
+    "modmenu": [
+      "${template.group.dot}.${template.id}.ModMenuCompat"
+    ]
+  },
+  "depends": {
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version_range}",
+    "big_shot_lib": ">=${big_shot_version}",
+    "yet_another_config_lib_v3": ">=${yacl_version}"
+  }
+}
